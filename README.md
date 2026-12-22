@@ -1,29 +1,39 @@
-# Abdullah Mansuri
+<img src="header.jpg" alt="A toy brick workbench with a train, a 3D printer, a football pitch, a robot arm, two phones, a suitcase, a robot, a locked crate and a minifigure of Abdullah" width="100%">
 
-Hey, I'm Abdullah. I like building cool stuff, physical and virtual, sometimes where the 2 meet. I'm a big consumer electronics nerd.
+# Hi, I'm Abdullah
 
-I work at the intersection of AI, startups, community & deep tech. I build products and communities that open up access to capital, opportunity & connection.
+At college I was the kid hogging the 3D printer, building random side projects from whatever I could find in the workshop. Not much has changed.
 
-Prev: product @ Outer Circle; one of the youngest product hires @ Centrica, the UK's largest energy company.
+I work across product, growth and operations, often all three at once, and I've owned [products serving millions of people](https://ensek.com/customer-stories/british-gas-customer-story) across the UK. I also like building spaces and communities that bring different people together, mostly offline.
 
-## Things I'm building
+[LinkedIn](https://www.linkedin.com/in/abdullah-mansuri-product-manager/) · [X](https://x.com/Real_Abdullah7) · [Uncooked Labs](https://uncookedlabs.com/)
 
-🚀 **Uncooked**: A home for finding promising people early, helping them grow and opening doors to meaningful work. We're trying to get 1 million young people into meaningful opportunities by 2030.
+## What I'm building now
 
-🛠️ **Uncooked Labs**: A UK home for people building the physical future in hardware & deep tech: robots, rockets & everything in between.
+**[Uncooked Labs](https://uncookedlabs.com/)**: a space for people building robots, rockets and everything in between. Hardware builders are scattered, and most are on their own. Put them in one room and the UK looks different. Members from 70+ universities, Oxbridge to Waterloo.
 
-🔎 **Uncooked Jobs**: The trust layer for hiring. Founders see what people can do and hire on proof.
+**[OCFellows](https://www.linkedin.com/feed/update/urn:li:activity:7446859250582327296/)**: a founder residency for outliers across Oxford, Cambridge and London. 2 cohorts, 60+ founders. We're creating Renaissance 2.0.
 
-🤝 **OC[F]ellows**: A founder residency across Oxford, Cambridge & London. 2 cohorts, 60+ founders.
+The goal: get 1 million young people into meaningful opportunities by 2030.
 
-Labs and Jobs are both part of Uncooked.
+## On the workbench
 
-## Side projects
+Side projects I'm tinkering with. More when they launch.
 
-| | Things I am working on |
-| --- | --- |
-| 🧭 | Safety infra for the most sacred journey for 2 billion people. |
-| ⚽ | Be the first to spot football's next star before the world does. |
-| 🎭 | Part Guess Who, part poker face. Two phones, one code, no sign-up. |
+<table>
+<tr><td><b>The train</b></td><td>Flighty for UK trains.</td></tr>
+<tr><td><b>The pitch</b></td><td>Be the first to spot football's next star before the world does.</td></tr>
+<tr><td><b>The two phones</b></td><td>Part Guess Who, part poker face. One code, no sign up.</td></tr>
+<tr><td><b>The suitcase</b></td><td>Making a sacred journey easier to plan.</td></tr>
+<tr><td><b>The locked crate</b></td><td>Hardware ideas I can't show you yet.</td></tr>
+</table>
 
-Interested in working together? Say hello on [X](https://x.com/Real_Abdullah7) or [LinkedIn](https://www.linkedin.com/in/abdullah-mansuri-product-manager).
+## Back in the day
+
+**Wealth Warden**, one of a few hackathon projects: an AI copilot to help self employed people and accountants file their tax returns. Made an MVP, pitched it and won.
+
+---
+
+Consumer electronics nerd, always keen to chat product, startups, hardware and football. Hopefully United don't get relegated :)
+
+If you're building something ambitious, or any of this interests you, [do reach out](https://www.linkedin.com/in/abdullah-mansuri-product-manager/).
